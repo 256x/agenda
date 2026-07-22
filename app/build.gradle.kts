@@ -12,11 +12,12 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.hilt)
     alias(libs.plugins.ksp)
+    alias(libs.plugins.play.publisher)
 }
 
 android {
     namespace = "fumi.day.literalagenda"
-    compileSdk = 35
+    compileSdk = 36
 
     dependenciesInfo {
         includeInApk = false
@@ -39,9 +40,9 @@ android {
     defaultConfig {
         applicationId = "fumi.day.literalagenda"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 8
-        versionName = "1.4.0"
+        targetSdk = 36
+        versionCode = 9
+        versionName = "1.4.1"
     }
 
     buildTypes {
@@ -70,6 +71,12 @@ kotlin {
     compilerOptions {
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
     }
+}
+
+play {
+    serviceAccountCredentials = file("/home/fumi/Documents/AndroidKeys/play-publisher.json")
+    defaultToAppBundles = true
+    track.set("internal")
 }
 
 dependencies {
