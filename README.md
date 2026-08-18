@@ -11,10 +11,10 @@ A minimalist text-based agenda app with Git sync.
 </p>
 
 <p>
-    <img width="180" alt="List Screen" src="./docs/play_store_assets/phone_01_list.png" />
-    <img width="180" alt="Agenda Detail Screen" src="./docs/play_store_assets/phone_04_event.png" />
-    <img width="180" alt="Calendar View Screen" src="./docs/play_store_assets/phone_02_calendar.png" />
-    <img width="180" alt="Setting Screen" src="./docs/play_store_assets/phone_06_settings.png" />
+    <img width="180" alt="List Screen" src="./docs/screenshots/phone_01_list.png" />
+    <img width="180" alt="Agenda Detail Screen" src="./docs/screenshots/phone_04_event.png" />
+    <img width="180" alt="Calendar View Screen" src="./docs/screenshots/phone_02_calendar.png" />
+    <img width="180" alt="Setting Screen" src="./docs/screenshots/phone_06_settings.png" />
 </p>
 
 
