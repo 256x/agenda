@@ -18,7 +18,7 @@
         errorLine1="agp = &quot;8.7.3&quot;"
         errorLine2="      ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="2"
             column="7"/>
     </issue>
@@ -29,7 +29,7 @@
         errorLine1="agp = &quot;8.7.3&quot;"
         errorLine2="      ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="2"
             column="7"/>
     </issue>
@@ -40,7 +40,7 @@
         errorLine1="agp = &quot;8.7.3&quot;"
         errorLine2="      ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="2"
             column="7"/>
     </issue>
@@ -51,7 +51,7 @@
         errorLine1="kotlin = &quot;2.1.0&quot;"
         errorLine2="         ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="3"
             column="10"/>
     </issue>
@@ -62,7 +62,7 @@
         errorLine1="kotlin = &quot;2.1.0&quot;"
         errorLine2="         ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="3"
             column="10"/>
     </issue>
@@ -73,7 +73,7 @@
         errorLine1="kotlin = &quot;2.1.0&quot;"
         errorLine2="         ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="3"
             column="10"/>
     </issue>
@@ -84,7 +84,7 @@
         errorLine1="kotlin = &quot;2.1.0&quot;"
         errorLine2="         ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="3"
             column="10"/>
     </issue>
@@ -95,7 +95,7 @@
         errorLine1="kotlin = &quot;2.1.0&quot;"
         errorLine2="         ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="3"
             column="10"/>
     </issue>
@@ -106,7 +106,7 @@
         errorLine1="kotlin = &quot;2.1.0&quot;"
         errorLine2="         ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="3"
             column="10"/>
     </issue>
@@ -117,7 +117,7 @@
         errorLine1="compose-bom = &quot;2024.12.01&quot;"
         errorLine2="              ~~~~~~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="4"
             column="15"/>
     </issue>
@@ -128,7 +128,7 @@
         errorLine1="compose-bom = &quot;2024.12.01&quot;"
         errorLine2="              ~~~~~~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="4"
             column="15"/>
     </issue>
@@ -139,7 +139,7 @@
         errorLine1="compose-bom = &quot;2024.12.01&quot;"
         errorLine2="              ~~~~~~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="4"
             column="15"/>
     </issue>
@@ -150,7 +150,7 @@
         errorLine1="hilt = &quot;2.54&quot;"
         errorLine2="       ~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="5"
             column="8"/>
     </issue>
@@ -161,7 +161,7 @@
         errorLine1="hilt = &quot;2.54&quot;"
         errorLine2="       ~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="5"
             column="8"/>
     </issue>
@@ -172,7 +172,7 @@
         errorLine1="hilt = &quot;2.54&quot;"
         errorLine2="       ~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="5"
             column="8"/>
     </issue>
@@ -183,7 +183,7 @@
         errorLine1="hilt = &quot;2.54&quot;"
         errorLine2="       ~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="5"
             column="8"/>
     </issue>
@@ -194,7 +194,7 @@
         errorLine1="hilt = &quot;2.54&quot;"
         errorLine2="       ~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="5"
             column="8"/>
     </issue>
@@ -205,7 +205,7 @@
         errorLine1="hilt = &quot;2.54&quot;"
         errorLine2="       ~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="5"
             column="8"/>
     </issue>
@@ -216,7 +216,7 @@
         errorLine1="hilt = &quot;2.54&quot;"
         errorLine2="       ~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="5"
             column="8"/>
     </issue>
@@ -227,7 +227,7 @@
         errorLine1="hilt = &quot;2.54&quot;"
         errorLine2="       ~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="5"
             column="8"/>
     </issue>
@@ -238,7 +238,7 @@
         errorLine1="hilt = &quot;2.54&quot;"
         errorLine2="       ~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="5"
             column="8"/>
     </issue>
@@ -249,7 +249,7 @@
         errorLine1="hilt-navigation = &quot;1.2.0&quot;"
         errorLine2="                  ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="6"
             column="19"/>
     </issue>
@@ -260,7 +260,7 @@
         errorLine1="hilt-navigation = &quot;1.2.0&quot;"
         errorLine2="                  ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="6"
             column="19"/>
     </issue>
@@ -271,7 +271,7 @@
         errorLine1="hilt-navigation = &quot;1.2.0&quot;"
         errorLine2="                  ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="6"
             column="19"/>
     </issue>
@@ -282,7 +282,7 @@
         errorLine1="navigation = &quot;2.8.5&quot;"
         errorLine2="             ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="7"
             column="14"/>
     </issue>
@@ -293,7 +293,7 @@
         errorLine1="navigation = &quot;2.8.5&quot;"
         errorLine2="             ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="7"
             column="14"/>
     </issue>
@@ -304,7 +304,7 @@
         errorLine1="navigation = &quot;2.8.5&quot;"
         errorLine2="             ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="7"
             column="14"/>
     </issue>
@@ -315,7 +315,7 @@
         errorLine1="datastore = &quot;1.1.1&quot;"
         errorLine2="            ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="8"
             column="13"/>
     </issue>
@@ -326,7 +326,7 @@
         errorLine1="datastore = &quot;1.1.1&quot;"
         errorLine2="            ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="8"
             column="13"/>
     </issue>
@@ -337,7 +337,7 @@
         errorLine1="datastore = &quot;1.1.1&quot;"
         errorLine2="            ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="8"
             column="13"/>
     </issue>
@@ -348,7 +348,7 @@
         errorLine1="ksp = &quot;2.1.0-1.0.29&quot;"
         errorLine2="      ~~~~~~~~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="9"
             column="7"/>
     </issue>
@@ -359,7 +359,7 @@
         errorLine1="ksp = &quot;2.1.0-1.0.29&quot;"
         errorLine2="      ~~~~~~~~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="9"
             column="7"/>
     </issue>
@@ -370,7 +370,7 @@
         errorLine1="ksp = &quot;2.1.0-1.0.29&quot;"
         errorLine2="      ~~~~~~~~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="9"
             column="7"/>
     </issue>
@@ -381,7 +381,7 @@
         errorLine1="coroutines = &quot;1.9.0&quot;"
         errorLine2="             ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="10"
             column="14"/>
     </issue>
@@ -392,7 +392,7 @@
         errorLine1="coroutines = &quot;1.9.0&quot;"
         errorLine2="             ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="10"
             column="14"/>
     </issue>
@@ -403,7 +403,7 @@
         errorLine1="coroutines = &quot;1.9.0&quot;"
         errorLine2="             ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="10"
             column="14"/>
     </issue>
@@ -414,7 +414,7 @@
         errorLine1="security = &quot;1.0.0&quot;"
         errorLine2="           ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="11"
             column="12"/>
     </issue>
@@ -425,7 +425,7 @@
         errorLine1="security = &quot;1.0.0&quot;"
         errorLine2="           ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="11"
             column="12"/>
     </issue>
@@ -436,7 +436,7 @@
         errorLine1="security = &quot;1.0.0&quot;"
         errorLine2="           ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="11"
             column="12"/>
     </issue>
@@ -447,7 +447,7 @@
         errorLine1="activity-compose = { group = &quot;androidx.activity&quot;, name = &quot;activity-compose&quot;, version = &quot;1.9.3&quot; }"
         errorLine2="                                                                                       ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="20"
             column="88"/>
     </issue>
@@ -458,7 +458,7 @@
         errorLine1="activity-compose = { group = &quot;androidx.activity&quot;, name = &quot;activity-compose&quot;, version = &quot;1.9.3&quot; }"
         errorLine2="                                                                                       ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="20"
             column="88"/>
     </issue>
@@ -469,7 +469,7 @@
         errorLine1="activity-compose = { group = &quot;androidx.activity&quot;, name = &quot;activity-compose&quot;, version = &quot;1.9.3&quot; }"
         errorLine2="                                                                                       ~~~~~~~">
         <location
-            file="$HOME/Documents/projects/LiteralAgenda/gradle/libs.versions.toml"
+            file="$HOME/Documents/projects/literalagenda/gradle/libs.versions.toml"
             line="20"
             column="88"/>
     </issue>
